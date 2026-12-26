@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import { type DxButtonTypes } from 'devextreme-vue/button';
 import { DxForm, DxItem } from 'devextreme-vue/form';
 import DxDropDownBox from 'devextreme-vue/drop-down-box';
