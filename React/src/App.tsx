@@ -2,7 +2,7 @@ import {
   useCallback, useMemo, useRef, useState,
 } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import Form, { SimpleItem, RequiredRule, ButtonItem } from 'devextreme-react/form';
 import DropDownBox, { type DropDownBoxRef, type DropDownBoxTypes } from 'devextreme-react/drop-down-box';
 import { type ButtonTypes } from 'devextreme-react/button';
