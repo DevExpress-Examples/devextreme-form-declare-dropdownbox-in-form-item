@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import {
   DxDataGridModule,
   DxDropDownBoxComponent,
@@ -6,10 +6,10 @@ import {
   DxFormModule,
   DxValidatorModule,
 } from 'devextreme-angular';
+import type { DxDataGridTypes } from 'devextreme-angular/ui/data-grid';
+import type { DxFormTypes } from 'devextreme-angular/ui/form';
 import validationEngine from 'devextreme/ui/validation_engine';
 import notify from 'devextreme/ui/notify';
-import { DxDataGridTypes } from 'devextreme-angular/ui/data-grid';
-import { DxFormTypes } from 'devextreme-angular/ui/form';
 import { Employee, Service, Status } from './app.service';
 
 @Component({
@@ -18,7 +18,6 @@ import { Employee, Service, Status } from './app.service';
   styleUrls: ['./app.component.scss'],
   standalone: true,
   imports: [DxFormModule, DxDropDownBoxModule, DxDataGridModule, DxValidatorModule],
-  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [Service],
 })
 export class AppComponent {
