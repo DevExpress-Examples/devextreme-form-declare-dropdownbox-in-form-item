@@ -1,12 +1,12 @@
 <div class="default-style">
   <dx-form id="form" [formData]="employee" validationGroup="formGroup">
-    <dxi-item dataField="owner" [isRequired]="true"> </dxi-item>
-    <dxi-item
+    <dxi-form-item dataField="owner" [isRequired]="true"> </dxi-form-item>
+    <dxi-form-item
       dataField="status"
       [isRequired]="true"
       template="statusTemplate"
-    ></dxi-item>
-    <dxi-item
+    ></dxi-form-item>
+    <dxi-form-item
       itemType="button"
       horizontalAlignment="left"
       [buttonOptions]="{
@@ -14,7 +14,7 @@
         type: 'success',
         onClick: validateClick,
       }"
-    ></dxi-item>
+    ></dxi-form-item>
 
     <div *dxTemplate="let itemInfo of 'statusTemplate'">
       <dx-drop-down-box
@@ -33,12 +33,15 @@
             [selectedRowKeys]="getSelectedRowKeys(employee.status)"
             (onSelectionChanged)="gridSelectionChanged($event, ddbox, itemInfo)"
           >
-            <dxo-selection mode="single"></dxo-selection>
+            <dxo-data-grid-selection mode="single"></dxo-data-grid-selection>
           </dx-data-grid>
         </div>
         <dx-validator validationGroup="formGroup">
-          <dxi-validation-rule type="required" message="Status is required">
-          </dxi-validation-rule>
+          <dxi-validator-validation-rule
+            type="required"
+            message="Status is required"
+          >
+          </dxi-validator-validation-rule>
         </dx-validator>
       </dx-drop-down-box>
     </div>
